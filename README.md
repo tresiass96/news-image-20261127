@@ -2,7 +2,7 @@
 
 [![make.fun](https://img.shields.io/badge/make.fun-news--image--20261127-blue)](https://make.fun/c/news-image-20261127)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entry](https://img.shields.io/badge/entry-40%20stories%20%E2%80%A2%209%20regions%20%E2%80%A2%2017%20fields-green)](entry.png)
+[![Entry](https://img.shields.io/badge/entry-40%20stories%20%E2%80%A2%2010%20regions%20%E2%80%A2%2019%20fields-green)](entry.png)
 
 One image summing up the world's news of **Friday 27 November 2026**,
 for the make.fun bounty `news-image-20261127` ($100, top 50 paid).
@@ -12,7 +12,7 @@ Deadline 29 Nov 2026 07:00 WIB; results 13 Dec 2026.
 
 ## What it is
 
-- **40 stories, 9 regions, 17 fields** — 3 hero cards, 10 cards, 27 more
+- **40 stories, 10 regions, 19 fields** — 3 hero cards, 10 cards, 27 more
   in the list below, plus a UTC timeline, a numbers panel, a world map
   and a date check.
 - Every story happened or was first reported on Friday 27 November 2026

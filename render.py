@@ -161,9 +161,9 @@ ALSO = [
     (40, "Valencia", "M\u00e1rquez to retire from MotoGP, cites health"),
 ]
 
-PILLS = [("EUROPE", 10), ("MID EAST", 6), ("AFRICA", 6), ("N. AMERICA", 6),
-         ("LATIN AM.", 5), ("E. ASIA", 3), ("SE ASIA", 2), ("OCEANIA", 1),
-         ("GLOBAL", 1)]
+PILLS = [("EUROPE", 8), ("E. EUR", 2), ("MID EAST", 6), ("AFRICA", 6),
+         ("N. AMER.", 6), ("LATAM", 5), ("E. ASIA", 3), ("SE ASIA", 2),
+         ("OCEANIA", 1), ("GLOBAL", 1)]
 
 # ---------------------------------------------------------------- scenes
 # Small drawn scenes (vector shapes, no photos). Each returns an image.
@@ -352,7 +352,7 @@ def main():
     # top bar
     d.rectangle([0, 0, W, 28], fill=NAVY)
     d.text((20, 6), "THE WORLD IN ONE DAY", font=SANS_B(13), fill=(255, 255, 255))
-    r = "40 STORIES  \u00b7  9 REGIONS  \u00b7  17 FIELDS  \u00b7  ALL FROM FRIDAY 27 NOVEMBER 2026"
+    r = "40 STORIES  \u00b7  10 REGIONS  \u00b7  19 FIELDS  \u00b7  ALL FROM FRIDAY 27 NOVEMBER 2026"
     d.text((W - 20, 7), r, font=SANS_B(11), fill=GOLD, anchor="ra")
     # title
     d.text((20, 34), "Friday 27 November 2026", font=SERIF_B(56), fill=NAVY)
@@ -362,7 +362,7 @@ def main():
     x = 20
     y = 132
     cols = [(178, 34, 34), (200, 90, 30), (40, 110, 70), (30, 80, 160), (120, 60, 140),
-            (180, 130, 30), (30, 130, 150), (90, 90, 110), (90, 90, 110)]
+            (180, 130, 30), (30, 130, 150), (90, 90, 110), (70, 70, 90), (110, 110, 120)]
     for (name, n), c in zip(PILLS, cols):
         label = f"{name} {n}"
         f = SANS_B(10)
